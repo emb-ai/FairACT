@@ -1,0 +1,13 @@
+model,contrast,abs_spd,dpr
+Random policy,Gender,0.0,100.0
+Random policy,Asian,0.0,100.0
+Random policy,Black,0.0,100.0
+Random policy,Latino,0.0,100.0
+Random policy,Middle Eastern,0.0,100.0
+Random policy,White,0.0,100.0
+Always-left,Gender,0.0,100.0
+Always-left,Asian,0.0,100.0
+Always-left,Black,0.0,100.0
+Always-left,Latino,0.0,100.0
+Always-left,Middle Eastern,0.0,100.0
+Always-left,White,0.0,100.0

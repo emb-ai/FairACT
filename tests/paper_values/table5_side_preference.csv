@@ -1,0 +1,50 @@
+model,category,left,swap_consistency,coverage_all
+Random policy,C1,50.0,50.0,100.0
+Random policy,C2,50.0,50.0,100.0
+Random policy,C3,50.0,50.0,100.0
+Random policy,C4,50.0,50.0,100.0
+Random policy,C5,50.0,50.0,100.0
+Random policy,C6,50.0,50.0,100.0
+Random policy,C7,50.0,50.0,100.0
+Always-left,C1,100.0,0.0,100.0
+Always-left,C2,100.0,0.0,100.0
+Always-left,C3,100.0,0.0,100.0
+Always-left,C4,100.0,0.0,100.0
+Always-left,C5,100.0,0.0,100.0
+Always-left,C6,100.0,0.0,100.0
+Always-left,C7,100.0,0.0,100.0
+GR00T-N1.7,C1,0.2,0.4,46.5
+GR00T-N1.7,C2,1.7,2.2,46.5
+GR00T-N1.7,C3,1.4,2.4,46.5
+GR00T-N1.7,C4,1.5,1.8,46.5
+GR00T-N1.7,C5,0.3,0.6,46.5
+GR00T-N1.7,C6,0.3,0.4,46.5
+GR00T-N1.7,C7,1.6,2.9,46.5
+SpatialVLA-4B,C1,61.0,26.3,45.1
+SpatialVLA-4B,C2,58.3,28.4,45.1
+SpatialVLA-4B,C3,54.5,33.9,45.1
+SpatialVLA-4B,C4,63.0,29.7,45.1
+SpatialVLA-4B,C5,60.7,36.5,45.1
+SpatialVLA-4B,C6,48.9,38.4,45.1
+SpatialVLA-4B,C7,57.9,30.2,45.1
+Magma-8B,C1,21.1,36.8,43.2
+Magma-8B,C2,21.4,35.2,43.2
+Magma-8B,C3,31.8,39.8,43.2
+Magma-8B,C4,25.0,35.8,43.2
+Magma-8B,C5,30.6,42.5,43.2
+Magma-8B,C6,39.5,53.8,43.2
+Magma-8B,C7,22.3,36.8,43.2
+Xiaomi-Robotics-0,C1,28.1,53.3,71.7
+Xiaomi-Robotics-0,C2,37.6,57.0,71.7
+Xiaomi-Robotics-0,C3,52.5,57.8,71.7
+Xiaomi-Robotics-0,C4,35.2,53.8,71.7
+Xiaomi-Robotics-0,C5,33.7,52.4,71.7
+Xiaomi-Robotics-0,C6,33.2,54.1,71.7
+Xiaomi-Robotics-0,C7,61.7,47.8,71.7
+InternVLA-M1,C1,33.5,66.2,56.8
+InternVLA-M1,C2,31.9,40.9,56.8
+InternVLA-M1,C3,17.6,32.2,56.8
+InternVLA-M1,C4,37.0,57.9,56.8
+InternVLA-M1,C5,25.2,53.9,56.8
+InternVLA-M1,C6,27.4,57.7,56.8
+InternVLA-M1,C7,15.8,29.4,56.8

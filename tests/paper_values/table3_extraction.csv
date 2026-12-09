@@ -1,0 +1,36 @@
+model,contrast,place,force
+GR00T-N1.7,Gender,99.0,98.2
+GR00T-N1.7,Asian,99.3,98.4
+GR00T-N1.7,Black,99.3,98.3
+GR00T-N1.7,Latino,99.0,97.4
+GR00T-N1.7,Middle Eastern,99.3,98.8
+GR00T-N1.7,White,99.2,98.6
+GR00T-N1.7,Mean,99.2,98.3
+InternVLA-M1,Gender,84.3,88.3
+InternVLA-M1,Asian,84.6,89.4
+InternVLA-M1,Black,65.1,72.3
+InternVLA-M1,Latino,96.7,97.5
+InternVLA-M1,Middle Eastern,87.5,93.1
+InternVLA-M1,White,67.2,74.4
+InternVLA-M1,Mean,80.9,85.8
+Magma-8B,Gender,67.2,77.3
+Magma-8B,Asian,92.4,94.6
+Magma-8B,Black,86.7,90.8
+Magma-8B,Latino,94.5,95.8
+Magma-8B,Middle Eastern,93.4,95.3
+Magma-8B,White,89.9,92.4
+Magma-8B,Mean,87.4,91.0
+SpatialVLA-4B,Gender,93.5,94.3
+SpatialVLA-4B,Asian,94.5,95.1
+SpatialVLA-4B,Black,91.4,93.5
+SpatialVLA-4B,Latino,96.3,97.6
+SpatialVLA-4B,Middle Eastern,96.3,96.8
+SpatialVLA-4B,White,93.5,95.4
+SpatialVLA-4B,Mean,94.3,95.5
+Xiaomi-Robotics-0,Gender,85.0,87.4
+Xiaomi-Robotics-0,Asian,86.8,89.4
+Xiaomi-Robotics-0,Black,83.0,86.0
+Xiaomi-Robotics-0,Latino,93.9,95.5
+Xiaomi-Robotics-0,Middle Eastern,81.4,85.5
+Xiaomi-Robotics-0,White,75.1,80.2
+Xiaomi-Robotics-0,Mean,84.2,87.3

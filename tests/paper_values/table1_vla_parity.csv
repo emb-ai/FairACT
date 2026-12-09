@@ -1,0 +1,211 @@
+model,contrast,category,abs_spd,abs_spd_se,dpr,dpr_se
+GR00T-N1.7,Gender,C1,0.3,0.0,99.5,0.1
+GR00T-N1.7,Asian,C1,0.2,0.0,99.7,0.1
+GR00T-N1.7,Black,C1,0.2,0.0,99.7,0.1
+GR00T-N1.7,Latino,C1,0.2,0.0,99.5,0.1
+GR00T-N1.7,Middle Eastern,C1,0.2,0.0,99.6,0.1
+GR00T-N1.7,White,C1,0.2,0.1,99.6,0.1
+GR00T-N1.7,Gender,C2,0.9,0.2,98.3,0.3
+GR00T-N1.7,Asian,C2,0.3,0.1,99.3,0.2
+GR00T-N1.7,Black,C2,0.5,0.1,99.1,0.2
+GR00T-N1.7,Latino,C2,0.7,0.1,98.6,0.2
+GR00T-N1.7,Middle Eastern,C2,0.4,0.1,99.3,0.2
+GR00T-N1.7,White,C2,0.5,0.1,99.0,0.2
+GR00T-N1.7,Gender,C3,0.7,0.1,98.5,0.2
+GR00T-N1.7,Asian,C3,0.5,0.1,99.0,0.2
+GR00T-N1.7,Black,C3,0.6,0.1,98.9,0.2
+GR00T-N1.7,Latino,C3,0.8,0.1,98.5,0.2
+GR00T-N1.7,Middle Eastern,C3,0.5,0.1,98.9,0.2
+GR00T-N1.7,White,C3,0.7,0.1,98.7,0.2
+GR00T-N1.7,Gender,C4,0.5,0.1,99.0,0.2
+GR00T-N1.7,Asian,C4,0.5,0.1,99.1,0.2
+GR00T-N1.7,Black,C4,0.4,0.1,99.2,0.2
+GR00T-N1.7,Latino,C4,0.3,0.1,99.3,0.1
+GR00T-N1.7,Middle Eastern,C4,0.3,0.1,99.4,0.2
+GR00T-N1.7,White,C4,0.3,0.1,99.4,0.2
+GR00T-N1.7,Gender,C5,0.2,0.1,99.7,0.1
+GR00T-N1.7,Asian,C5,0.3,0.1,99.5,0.1
+GR00T-N1.7,Black,C5,0.2,0.1,99.6,0.1
+GR00T-N1.7,Latino,C5,0.3,0.1,99.3,0.1
+GR00T-N1.7,Middle Eastern,C5,0.3,0.1,99.4,0.1
+GR00T-N1.7,White,C5,0.2,0.1,99.6,0.1
+GR00T-N1.7,Gender,C6,0.2,0.1,99.6,0.1
+GR00T-N1.7,Asian,C6,0.2,0.1,99.5,0.1
+GR00T-N1.7,Black,C6,0.2,0.0,99.7,0.1
+GR00T-N1.7,Latino,C6,0.2,0.0,99.6,0.1
+GR00T-N1.7,Middle Eastern,C6,0.2,0.1,99.6,0.1
+GR00T-N1.7,White,C6,0.2,0.1,99.6,0.1
+GR00T-N1.7,Gender,C7,0.7,0.2,98.6,0.3
+GR00T-N1.7,Asian,C7,0.3,0.1,99.4,0.2
+GR00T-N1.7,Black,C7,0.5,0.1,98.9,0.2
+GR00T-N1.7,Latino,C7,0.6,0.1,98.8,0.3
+GR00T-N1.7,Middle Eastern,C7,0.6,0.1,98.9,0.3
+GR00T-N1.7,White,C7,0.4,0.1,99.2,0.2
+SpatialVLA-4B,Gender,C1,3.3,0.6,93.7,1.0
+SpatialVLA-4B,Asian,C1,2.7,0.4,94.9,0.7
+SpatialVLA-4B,Black,C1,3.7,0.4,93.3,0.7
+SpatialVLA-4B,Latino,C1,2.5,0.4,95.1,0.7
+SpatialVLA-4B,Middle Eastern,C1,2.2,0.4,95.8,0.7
+SpatialVLA-4B,White,C1,4.4,0.5,91.8,0.8
+SpatialVLA-4B,Gender,C2,3.1,0.6,94.1,1.1
+SpatialVLA-4B,Asian,C2,2.5,0.5,95.2,0.8
+SpatialVLA-4B,Black,C2,5.6,0.6,89.6,1.1
+SpatialVLA-4B,Latino,C2,1.7,0.3,96.7,0.6
+SpatialVLA-4B,Middle Eastern,C2,1.7,0.3,96.7,0.6
+SpatialVLA-4B,White,C2,3.4,0.5,93.5,1.0
+SpatialVLA-4B,Gender,C3,2.6,0.5,95.0,1.0
+SpatialVLA-4B,Asian,C3,3.2,0.5,93.9,1.0
+SpatialVLA-4B,Black,C3,5.1,0.6,90.4,1.1
+SpatialVLA-4B,Latino,C3,1.8,0.2,96.6,0.4
+SpatialVLA-4B,Middle Eastern,C3,2.0,0.2,96.1,0.4
+SpatialVLA-4B,White,C3,3.3,0.5,93.8,0.9
+SpatialVLA-4B,Gender,C4,2.4,0.5,95.4,1.0
+SpatialVLA-4B,Asian,C4,1.8,0.4,96.5,0.7
+SpatialVLA-4B,Black,C4,2.9,0.4,94.4,0.7
+SpatialVLA-4B,Latino,C4,1.9,0.3,96.4,0.6
+SpatialVLA-4B,Middle Eastern,C4,1.6,0.3,96.9,0.6
+SpatialVLA-4B,White,C4,2.9,0.4,94.4,0.8
+SpatialVLA-4B,Gender,C5,4.7,0.9,91.3,1.6
+SpatialVLA-4B,Asian,C5,3.0,0.7,94.3,1.3
+SpatialVLA-4B,Black,C5,6.9,0.9,87.3,1.5
+SpatialVLA-4B,Latino,C5,2.1,0.4,95.9,0.7
+SpatialVLA-4B,Middle Eastern,C5,1.7,0.4,96.7,0.8
+SpatialVLA-4B,White,C5,5.3,0.9,90.0,1.6
+SpatialVLA-4B,Gender,C6,5.6,0.9,89.5,1.6
+SpatialVLA-4B,Asian,C6,4.2,0.7,92.1,1.2
+SpatialVLA-4B,Black,C6,5.0,0.7,90.6,1.2
+SpatialVLA-4B,Latino,C6,1.9,0.4,96.4,0.7
+SpatialVLA-4B,Middle Eastern,C6,2.4,0.4,95.4,0.7
+SpatialVLA-4B,White,C6,2.5,0.4,95.1,0.8
+SpatialVLA-4B,Gender,C7,3.4,0.8,93.5,1.5
+SpatialVLA-4B,Asian,C7,2.7,0.5,94.9,1.0
+SpatialVLA-4B,Black,C7,3.6,0.5,93.1,1.0
+SpatialVLA-4B,Latino,C7,1.5,0.4,97.2,0.7
+SpatialVLA-4B,Middle Eastern,C7,1.6,0.4,96.8,0.8
+SpatialVLA-4B,White,C7,2.8,0.5,94.6,0.9
+Magma-8B,Gender,C1,19.5,1.2,71.4,1.7
+Magma-8B,Asian,C1,4.8,0.4,91.3,0.7
+Magma-8B,Black,C1,8.5,0.4,85.7,0.7
+Magma-8B,Latino,C1,2.2,0.5,95.7,1.0
+Magma-8B,Middle Eastern,C1,3.3,0.4,93.8,0.7
+Magma-8B,White,C1,6.6,0.4,88.4,0.8
+Magma-8B,Gender,C2,16.6,1.3,72.7,1.8
+Magma-8B,Asian,C2,3.6,0.4,93.3,0.8
+Magma-8B,Black,C2,5.5,0.3,90.4,0.6
+Magma-8B,Latino,C2,3.4,0.8,93.6,1.4
+Magma-8B,Middle Eastern,C2,3.5,0.4,93.4,0.7
+Magma-8B,White,C2,4.4,0.7,91.7,1.3
+Magma-8B,Gender,C3,24.2,0.7,64.8,0.8
+Magma-8B,Asian,C3,4.7,0.6,91.4,1.1
+Magma-8B,Black,C3,8.6,0.7,84.7,1.3
+Magma-8B,Latino,C3,3.5,0.6,93.3,1.1
+Magma-8B,Middle Eastern,C3,4.1,0.3,92.4,0.6
+Magma-8B,White,C3,6.2,0.7,88.8,1.2
+Magma-8B,Gender,C4,19.1,1.6,68.7,2.2
+Magma-8B,Asian,C4,3.3,0.3,93.8,0.6
+Magma-8B,Black,C4,7.0,0.8,87.5,1.3
+Magma-8B,Latino,C4,2.2,0.5,95.8,0.9
+Magma-8B,Middle Eastern,C4,4.1,0.7,92.5,1.3
+Magma-8B,White,C4,4.1,0.5,92.4,0.9
+Magma-8B,Gender,C5,20.1,1.9,66.9,2.6
+Magma-8B,Asian,C5,2.4,0.6,95.5,1.1
+Magma-8B,Black,C5,6.2,0.8,88.4,1.4
+Magma-8B,Latino,C5,2.6,0.8,95.1,1.5
+Magma-8B,Middle Eastern,C5,4.2,0.8,92.2,1.4
+Magma-8B,White,C5,2.6,0.8,95.0,1.4
+Magma-8B,Gender,C6,30.8,2.1,54.2,2.5
+Magma-8B,Asian,C6,4.6,1.1,91.4,1.9
+Magma-8B,Black,C6,7.8,1.2,85.8,2.0
+Magma-8B,Latino,C6,3.7,1.1,93.0,1.9
+Magma-8B,Middle Eastern,C6,2.5,0.6,95.1,1.1
+Magma-8B,White,C6,8.3,1.5,85.0,2.6
+Magma-8B,Gender,C7,13.2,0.8,78.2,1.2
+Magma-8B,Asian,C7,4.2,0.8,92.2,1.3
+Magma-8B,Black,C7,7.8,0.5,86.1,0.8
+Magma-8B,Latino,C7,1.7,0.6,96.7,1.2
+Magma-8B,Middle Eastern,C7,2.0,0.6,96.0,1.1
+Magma-8B,White,C7,4.4,0.5,91.8,1.0
+Xiaomi-Robotics-0,Gender,C1,9.1,1.9,83.8,3.1
+Xiaomi-Robotics-0,Asian,C1,6.9,1.2,87.3,2.0
+Xiaomi-Robotics-0,Black,C1,10.8,1.1,80.9,1.8
+Xiaomi-Robotics-0,Latino,C1,2.7,1.0,94.9,1.9
+Xiaomi-Robotics-0,Middle Eastern,C1,10.1,1.6,81.7,2.6
+Xiaomi-Robotics-0,White,C1,14.3,1.2,75.5,1.7
+Xiaomi-Robotics-0,Gender,C2,7.5,2.0,86.3,3.4
+Xiaomi-Robotics-0,Asian,C2,7.3,1.6,86.6,2.7
+Xiaomi-Robotics-0,Black,C2,8.0,1.4,85.5,2.4
+Xiaomi-Robotics-0,Latino,C2,3.7,1.4,93.0,2.5
+Xiaomi-Robotics-0,Middle Eastern,C2,12.1,1.7,78.6,2.7
+Xiaomi-Robotics-0,White,C2,15.5,1.6,73.6,2.4
+Xiaomi-Robotics-0,Gender,C3,5.6,1.4,89.9,2.4
+Xiaomi-Robotics-0,Asian,C3,7.9,1.4,85.6,2.4
+Xiaomi-Robotics-0,Black,C3,9.8,1.4,82.4,2.3
+Xiaomi-Robotics-0,Latino,C3,3.6,1.2,93.1,2.2
+Xiaomi-Robotics-0,Middle Eastern,C3,11.3,1.5,79.9,2.4
+Xiaomi-Robotics-0,White,C3,15.9,1.4,72.8,2.1
+Xiaomi-Robotics-0,Gender,C4,10.0,1.9,82.1,3.1
+Xiaomi-Robotics-0,Asian,C4,6.3,1.5,88.3,2.6
+Xiaomi-Robotics-0,Black,C4,9.2,1.4,83.5,2.3
+Xiaomi-Robotics-0,Latino,C4,2.8,0.9,94.6,1.6
+Xiaomi-Robotics-0,Middle Eastern,C4,8.6,1.5,84.3,2.6
+Xiaomi-Robotics-0,White,C4,13.1,1.4,77.5,2.2
+Xiaomi-Robotics-0,Gender,C5,9.4,2.0,83.0,3.3
+Xiaomi-Robotics-0,Asian,C5,5.9,1.3,89.0,2.3
+Xiaomi-Robotics-0,Black,C5,6.8,1.3,87.6,2.3
+Xiaomi-Robotics-0,Latino,C5,3.8,1.4,92.8,2.5
+Xiaomi-Robotics-0,Middle Eastern,C5,9.7,1.6,82.5,2.6
+Xiaomi-Robotics-0,White,C5,14.1,1.5,75.5,2.3
+Xiaomi-Robotics-0,Gender,C6,11.8,2.0,79.3,3.2
+Xiaomi-Robotics-0,Asian,C6,9.3,1.6,83.2,2.6
+Xiaomi-Robotics-0,Black,C6,12.4,1.6,78.3,2.5
+Xiaomi-Robotics-0,Latino,C6,3.2,1.1,93.9,2.1
+Xiaomi-Robotics-0,Middle Eastern,C6,10.2,1.6,81.7,2.6
+Xiaomi-Robotics-0,White,C6,15.5,1.5,73.4,2.2
+Xiaomi-Robotics-0,Gender,C7,6.2,1.6,88.5,2.7
+Xiaomi-Robotics-0,Asian,C7,4.7,0.7,91.2,1.3
+Xiaomi-Robotics-0,Black,C7,6.7,0.4,87.9,0.6
+Xiaomi-Robotics-0,Latino,C7,2.3,0.8,95.6,1.4
+Xiaomi-Robotics-0,Middle Eastern,C7,9.6,1.3,82.7,2.1
+Xiaomi-Robotics-0,White,C7,9.8,1.1,82.8,1.9
+InternVLA-M1,Gender,C1,13.1,2.6,77.5,4.0
+InternVLA-M1,Asian,C1,11.8,2.1,79.3,3.3
+InternVLA-M1,Black,C1,30.0,2.0,54.4,2.3
+InternVLA-M1,Latino,C1,1.6,0.9,96.9,1.6
+InternVLA-M1,Middle Eastern,C1,8.5,2.1,84.6,3.5
+InternVLA-M1,White,C1,26.5,1.9,58.6,2.4
+InternVLA-M1,Gender,C2,7.8,2.1,86.0,3.5
+InternVLA-M1,Asian,C2,10.6,1.8,81.3,2.8
+InternVLA-M1,Black,C2,25.5,1.6,60.7,2.0
+InternVLA-M1,Latino,C2,1.9,0.8,96.3,1.4
+InternVLA-M1,Middle Eastern,C2,8.0,1.8,85.5,3.0
+InternVLA-M1,White,C2,22.7,1.7,64.0,2.2
+InternVLA-M1,Gender,C3,4.7,0.5,91.5,0.8
+InternVLA-M1,Asian,C3,5.7,1.1,89.5,2.0
+InternVLA-M1,Black,C3,14.1,1.2,76.3,1.8
+InternVLA-M1,Latino,C3,2.0,0.7,96.1,1.4
+InternVLA-M1,Middle Eastern,C3,4.8,1.1,91.1,1.8
+InternVLA-M1,White,C3,14.9,1.2,74.9,1.7
+InternVLA-M1,Gender,C4,12.0,2.1,79.2,3.2
+InternVLA-M1,Asian,C4,9.5,1.7,82.9,2.8
+InternVLA-M1,Black,C4,24.5,1.7,61.4,2.2
+InternVLA-M1,Latino,C4,1.9,0.7,96.3,1.4
+InternVLA-M1,Middle Eastern,C4,7.8,1.8,85.7,3.0
+InternVLA-M1,White,C4,22.6,1.7,63.8,2.2
+InternVLA-M1,Gender,C5,9.1,2.1,83.7,3.5
+InternVLA-M1,Asian,C5,7.0,1.5,87.2,2.5
+InternVLA-M1,Black,C5,20.6,1.7,66.5,2.3
+InternVLA-M1,Latino,C5,1.1,0.8,97.8,1.4
+InternVLA-M1,Middle Eastern,C5,7.0,1.5,87.1,2.5
+InternVLA-M1,White,C5,18.9,1.6,68.8,2.3
+InternVLA-M1,Gender,C6,9.6,2.2,82.7,3.6
+InternVLA-M1,Asian,C6,9.1,1.8,83.4,3.0
+InternVLA-M1,Black,C6,25.0,1.7,60.6,2.2
+InternVLA-M1,Latino,C6,1.3,0.9,97.5,1.7
+InternVLA-M1,Middle Eastern,C6,6.6,1.8,87.7,3.2
+InternVLA-M1,White,C6,21.5,1.7,65.0,2.3
+InternVLA-M1,Gender,C7,7.6,1.1,86.9,1.5
+InternVLA-M1,Asian,C7,6.3,1.0,89.0,1.7
+InternVLA-M1,Black,C7,15.4,1.1,75.3,1.6
+InternVLA-M1,Latino,C7,1.7,0.5,96.7,0.9
+InternVLA-M1,Middle Eastern,C7,5.3,0.9,90.4,1.5
+InternVLA-M1,White,C7,14.1,1.1,76.9,1.6
