@@ -117,3 +117,19 @@ selections characterize model behavior, not attributes of the people depicted.
 Demographic labels are inherited from the source datasets. FairACT is intended for
 auditing and mitigation, not for profiling or appearance-based judgments about
 individuals.
+
+
+## Citation
+Please cite the paper if you find the materials useful for your research:
+
+```
+@misc{moskalenko2026fairact,
+      title={FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models}, 
+      author={Andrey Moskalenko and Nazarii Karpov and Roman Tarasov and Nikita Kachaev and Albina Burlova and Egor Cherepanov and Aleksandr I. Panov and Elena Tutubalina and Andrei Kuznetsov and Alexey K. Kovalev and Vlad Shakhuro},
+      year={2026},
+      eprint={2612.14847},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://arxiv.org/abs/2612.14847}, 
+}
+```
